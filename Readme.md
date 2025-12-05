@@ -1,7 +1,7 @@
 # Library Management System
 
 **Version:** 1.0 (Original Academic Release)
-**Author:** Akshay Kumar KS
+**Author:** Karuna Susan Benny
 
 ## Description
 This is the original implementation of the Library Management System developed during the MCA course. 
