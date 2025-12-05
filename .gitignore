@@ -1,0 +1,27 @@
+# --- Compilation Outputs ---
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.out
+*.app
+*.zip
+*.7z
+
+# --- Runtime Data (Do not sync DBs to Git usually) ---
+*.DAT
+*.dat
+*.BAK
+*.bak
+
+# --- Logs ---
+*.LOG
+*.log
+*.txt
+
+# --- Editor/IDE Settings ---
+.vscode/
+.idea/
+*.swp
+*.DS_Store
